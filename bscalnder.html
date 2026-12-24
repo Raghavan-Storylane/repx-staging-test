@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Low Tide Photography</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
+<style>
+/* Change the site's colours here */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1e1020);--ink:light-dark(#2e1731,#fbeee9);--soft:light-dark(#ffe3d8,#3a2039);--line:light-dark(#dcc6cf,#64465f);--plum:#3b1c40;--sun:#ffd766}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.5vw,46px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.btn,button{font:600 16px/1 Figtree,system-ui,sans-serif;min-height:46px;padding:0 20px;border-radius:6px;border:1px solid var(--line);background:none;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;text-decoration:none;background:var(--sun);color:#2e1731;border-color:var(--sun)}
+:focus-visible{outline:3px solid #e2604f;outline-offset:3px}
+svg{display:block;width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:#f7a184;color:#2e1731;min-height:min(760px,92vh);display:flex;flex-direction:column;overflow:hidden}
+.hero>svg{position:absolute;inset:0;height:100%}
+.hero header,.intro{position:relative;padding-inline:max(5vw,16px,calc((100vw - 1240px)/2))}
+.hero header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:14px}
+.logo{font:22px "Young Serif",Georgia,serif;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:16px}nav a:hover{text-decoration:underline}
+.intro{padding-top:clamp(20px,4vw,56px)}
+.intro h1{font-size:clamp(36px,5.4vw,52px);max-width:15ch}
+@media(max-width:800px){.wide{display:none}}
+.intro p{max-width:38ch;margin:14px 0 22px;font-weight:500}
+</style>
+<div class="hero" id="top">
+<svg viewBox="0 0 1200 760" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="hs" x2="0" y2="1"><stop stop-color="#f58f7c"/><stop offset="1" stop-color="#ffd9a8"/></linearGradient><linearGradient id="hw" x2="0" y2="1"><stop stop-color="#f3a08e"/><stop offset="1" stop-color="#8e4a72"/></linearGradient></defs>
+<path fill="url(#hs)" d="M0 0h1200v480H0z"/>
+<circle cx="790" cy="430" r="120" fill="#ffe3a0"/><circle cx="790" cy="430" r="84" fill="#fff3cf"/>
+<path fill="#e98a84" d="M0 440q120-50 260-28t250 14 220 30 470 4v40H0z"/>
+<path fill="url(#hw)" d="M0 470h1200v290H0z"/>
+<g fill="#ffe9b5"><path d="M690 484h200l-22 7H712zM722 504h140l-16 7H738zM700 526h176l-26 8H730zM742 552h100l-14 8h-70zM716 582h146l-24 9h-96z"/></g>
+<path fill="#a4527a" d="M1200 300q-70 0-110 50-50 20-70 74-40 16-60 56h240z"/><path fill="#c8697f" d="M1090 350q-50 20-70 74-40 16-60 56h50q20-80 80-130z"/>
+<g class="wide"><path fill="#f4e4dc" d="M1118 206h30l8 96h-46z"/><path fill="#d9b3b4" d="M1138 206h10l8 96h-16z"/><path fill="#3b1c40" d="M1114 196h38v12h-38zM1120 176h26v20h-26zM1116 176l17-16 17 16z"/><path fill="#fff3cf" d="M1125 180h16v13h-16z"/></g>
+<path fill="#6d3462" d="M0 640q200-40 420 0t420-14 360-40v174H0z"/>
+<path fill="#3b1c40" d="M420 760q90-86 250-96 190-10 300 26t230 0v70z"/>
+<g stroke="#2a1230" stroke-width="7" stroke-linecap="round"><path d="M850 560l-34 124M850 560l6 128M850 560l42 120"/></g>
+<path fill="#2a1230" d="M822 526h52v34h-52zM800 532h24v22h-24zM838 517h18v10h-18z"/><path fill="#ffd9a8" d="M800 532h4v22h-4z"/>
+<path fill="#2a1230" d="M905 520q34-14 52 18l10 74-8 84h-22l-8-70-12 70h-22l6-92-4-34-24-12 4-16 22 6z"/><circle cx="916" cy="500" r="20" fill="#2a1230"/><path fill="#e2604f" d="M894 496q2-26 26-24 20 2 18 24z"/>
+<g class="wide" fill="none" stroke="#6d3462" stroke-width="4" stroke-linecap="round"><path d="M600 210q14-14 24 0 12-14 26 0M668 254q10-10 18 0 8-10 18 0M960 160q12-12 20 0 10-12 22 0"/></g>
+</svg>
+<header><a class="logo" href="#top">Low Tide Photography</a><nav aria-label="Main"><a href="#work">Work</a><a href="#prices">Prices</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<div class="intro"><h1>Coast, people and quiet weather</h1><p>Portraits, weddings and landscapes, photographed by the sea in natural light.</p><a class="btn" href="#contact">Book a session</a></div>
+</div>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px 16px}
+.grid button{padding:0;border:0;border-radius:0;text-align:left;line-height:1.4}
+.grid svg{aspect-ratio:4/3;margin-bottom:10px;transition:filter .2s}.grid button:hover svg{filter:brightness(1.08)}
+.grid span{font-weight:400;opacity:.8}
+.note{font-size:14px;margin-top:24px;opacity:.8}
+dialog{border:0;padding:16px;width:min(1000px,94vw);max-width:none;background:#2a1230;color:#fbeee9}dialog::backdrop{background:#180a1bdd}
+#pic svg{max-height:72vh}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.bar p{flex:1 1 200px}.bar button{border-color:#8d6a88}
+</style>
+<main>
+<section class="band" id="work">
+<div class="top"><h2>Recent work</h2><div class="filters" id="filters" role="group" aria-label="Filter photos"></div></div>
+<div class="grid" id="grid"></div>
+<p class="note">Demo site: the studio, prices and contact details are made up, and the pictures are illustrations standing in for photos.</p>
+</section>
+<dialog id="box" aria-label="Photo viewer"><div id="pic"></div><div class="bar"><p id="cap"></p><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div></dialog>
+
+<style>
+#prices{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px;margin-top:36px}
+.plans div{border-top:2px solid var(--ink);padding-top:18px}
+.plans b{display:block;font:44px/1.2 "Young Serif",Georgia,serif;margin:8px 0}
+.plans ul{margin:14px 0 0;padding-left:20px}
+</style>
+<section class="band" id="prices">
+<h2>Sessions and prices</h2>
+<div class="plans">
+<div><h3>Portrait</h3><b>$180</b><p>One hour on the beach for one or two people.</p><ul><li>20 edited photos</li><li>Online gallery in a week</li><li>One location</li></ul></div>
+<div><h3>Family</h3><b>$260</b><p>Ninety relaxed minutes for up to six people.</p><ul><li>40 edited photos</li><li>Online gallery in a week</li><li>Dogs welcome</li></ul></div>
+<div><h3>Wedding</h3><b>$1,900</b><p>Eight hours, from getting ready to the first dances.</p><ul><li>400 edited photos</li><li>Online gallery in six weeks</li><li>Planning call included</li></ul></div>
+</div>
+</section>
+
+<style>
+#about,#contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,5vw,72px);align-items:center}
+#about p{margin-top:18px}
+#contact{background:var(--plum);color:#fbeee9;align-items:start}#contact p{margin-top:16px}
+form{display:grid;gap:16px}label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,select,textarea{font:16px/1.4 Figtree,system-ui,sans-serif;width:100%;min-height:46px;padding:10px 12px;border:1px solid #b893b2;border-radius:6px;background:#fff;color:#2e1731;color-scheme:light}
+form .btn{justify-self:start}#sent{margin:0!important;min-height:1.5em}
+footer{background:#2a1230;color:#fbeee9;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:24px max(5vw,16px,calc((100vw - 1240px)/2));font-size:15px}
+</style>
+<section class="band" id="about">
+<svg viewBox="0 0 600 440" role="img" aria-label="Illustration of a camera on a table by a window">
+<path fill="#f7a184" d="M0 0h600v440H0z"/><path fill="#ffd9a8" d="M60 0h480v270H60z"/><circle cx="420" cy="130" r="52" fill="#fff3cf"/><path fill="#c8697f" d="M60 200q130-50 260-12t220-6v88H60z"/><path fill="#f4e4dc" d="M292 0h16v270h-16zM40 262h520v18H40z"/>
+<path fill="#6d3462" d="M0 330h600v110H0z"/><path fill="#4c2350" d="M150 392h330l50 24H190z"/>
+<path fill="#2a1230" d="M150 206q0-18 18-18h58l18-30h112l18 30h58q18 0 18 18v170q0 18-18 18H168q-18 0-18-18z"/><path fill="#f4e4dc" d="M150 214h300v26H150z"/><path fill="#e2604f" d="M176 174h34v14h-34z"/><path fill="#ffd766" d="M396 200h32v10h-32z"/>
+<circle cx="300" cy="294" r="88" fill="#4c2350"/><circle cx="300" cy="294" r="70" fill="#180a1b"/><circle cx="300" cy="294" r="50" fill="#8e4a72"/><circle cx="300" cy="294" r="28" fill="#2a1230"/><path d="M262 274q12-28 40-30" fill="none" stroke="#ffd9a8" stroke-width="9" stroke-linecap="round"/>
+</svg>
+<div><h2>A small studio by the harbour</h2><p>Low Tide is run by Nora Vale, who photographs people outdoors and rarely asks anyone to pose. Most sessions start an hour before sunset, when the light is low and the beach is nearly empty.</p><p>If the weather turns, we move the date at no charge. Light rain and a bit of wind often make the best pictures.</p></div>
+</section>
+
+<section class="band" id="contact">
+<div><h2>Tell us what you have in mind</h2><p>Share a date and a few details, and we’ll suggest a place and time that suit the tide.</p><p>hello@lowtide.example<br>555-0142<br>4 Harbour Row</p></div>
+<form id="form">
+<label for="name">Name<input id="name" autocomplete="name" required></label>
+<label for="email">Email<input id="email" type="email" autocomplete="email" required></label>
+<label for="kind">Session<select id="kind"><option>Portrait</option><option>Family</option><option>Wedding</option></select></label>
+<label for="msg">Message<textarea id="msg" rows="4" required></textarea></label>
+<button class="btn">Send message</button><p id="sent" role="status"></p>
+</form>
+</section>
+</main>
+<footer><span>© 2026 Low Tide Photography</span><a href="#top">Back to top</a></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// To use a real photo, replace a scene's drawing with <image href="photo.jpg" width="600" height="450" preserveAspectRatio="xMidYMid slice"/>
+const shots=[
+['First light','Landscape','<path fill="#ffc79a" d="M0 0h600v450H0z"/><circle cx="410" cy="170" r="60" fill="#fff3cf"/><path fill="#e98a84" d="M0 230l130-110 90 80 90-60 130 110 160-50v250H0z"/><path fill="#a4527a" d="M0 290l170-90 150 100 130-60 150 70v140H0z"/><path fill="#4c2350" d="M0 380q160-80 320-20t280-20v110H0z"/>'],
+['Mina, on the pier','Portrait','<path fill="#7fb0b8" d="M0 0h600v450H0z"/><path fill="#3f7685" d="M0 250h600v200H0z"/><path fill="#d9ebe7" d="M40 290h150v6H40zM420 320h140v6H420zM90 350h90v6H90z"/><path fill="#3a1a22" d="M205 190q0-120 100-120t100 120q0 90 26 150H180q26-60 25-150z"/><path fill="#c98263" d="M275 250h60v80h-60z"/><path fill="#a9644c" d="M275 270q30 26 60 0v30q-30 20-60 0z"/><path fill="#ffd766" d="M130 450q10-120 145-132 30 24 60 0 135 12 145 132z"/><path fill="#e8b43f" d="M390 332q80 26 90 118h-70z"/><ellipse cx="305" cy="190" rx="62" ry="80" fill="#dc9675"/><path fill="#3a1a22" d="M238 180q0-90 72-88 66 2 62 92-20-50-62-56-50 6-72 52z"/><path fill="none" stroke="#3a1a22" stroke-width="5" stroke-linecap="round" d="M268 190q12 8 24 0M322 190q12 8 24 0"/><path fill="none" stroke="#9c3d3d" stroke-width="6" stroke-linecap="round" d="M286 232q20 14 40 0"/>'],
+['Just married','Wedding','<path fill="#f6cfc4" d="M0 0h600v450H0z"/><path fill="#e2958f" d="M0 270q200-50 600 0v180H0z"/><path fill="#f3dcc0" d="M0 340q300-50 600 0v110H0z"/><path fill="none" stroke="#7a4a3a" stroke-width="12" d="M150 380V90h300v290"/><path fill="#fff" d="M140 84h320q-20 80-90 34-70 50-130 0-70 50-100-34z"/><g fill="#e2604f"><circle cx="160" cy="90" r="20"/><circle cx="440" cy="90" r="20"/></g><g fill="#ffd766"><circle cx="186" cy="80" r="13"/><circle cx="414" cy="80" r="13"/></g><path fill="#3b1c40" d="M300 212q50-12 60 26l8 74-10 88h-22l-8-70-10 70h-22z"/><circle cx="326" cy="184" r="24" fill="#b87558"/><path fill="#2a1230" d="M302 180q2-26 26-24 24 2 22 24z"/><path fill="#fff" d="M250 214h38l8 60 34 130H200l40-130z"/><path fill="#ecd9da" d="M282 260l48 144h-40z"/><circle cx="270" cy="188" r="23" fill="#e3a585"/><path fill="#7a3b2c" d="M246 192q0-36 28-32 22 4 20 24-24-8-48 8z"/><path fill="#fff" opacity=".8" d="M252 170q-46 60-46 180 40-70 54-170z"/>'],
+['The keeper’s light','Landscape','<path fill="#2b2a55" d="M0 0h600v450H0z"/><g fill="#fff3cf"><circle cx="80" cy="60" r="3"/><circle cx="170" cy="120" r="2"/><circle cx="240" cy="40" r="3"/><circle cx="520" cy="70" r="3"/><circle cx="470" cy="150" r="2"/><circle cx="60" cy="190" r="2"/></g><path fill="#ffe3a0" opacity=".35" d="M350 122L0 50v150zM350 122l250-40v90z"/><path fill="#4a4a86" d="M0 290h600v160H0z"/><path fill="#17163a" d="M200 450q40-120 160-130t240 50v80z"/><path fill="#f4e4dc" d="M326 150h48l16 180h-80z"/><path fill="#b99fb4" d="M356 150h18l16 180h-22z"/><path fill="#e2604f" d="M322 196h56l4 40h-64zM314 282h72l4 40h-80z"/><path fill="#17163a" d="M318 140h64v12h-64zM324 100l26-24 26 24z"/><path fill="#ffe9a8" d="M330 100h40v40h-40z"/>'],
+['Sunday walk','Portrait','<path fill="#ffe0a3" d="M0 0h600v450H0z"/><path fill="#f3a08e" d="M0 210h600v90H0z"/><path fill="#fff" d="M0 292q75-18 150 0t150 0 150 0 150 0v24H0z"/><path fill="#d98e62" d="M0 310h600v140H0z"/><g fill="#3b1c40"><circle cx="220" cy="164" r="19"/><path d="M200 188h40l10 80-10 100h-14l-8-80-10 80h-14l4-100z"/><circle cx="340" cy="174" r="18"/><path d="M322 196h36l22 100h-18l-2 72h-12l-6-70-6 70h-12l-2-72h-16z"/><circle cx="280" cy="260" r="15"/><path d="M266 278h28l6 44-6 46h-10l-4-34-4 34h-10l-6-46z"/></g><path stroke="#3b1c40" stroke-width="8" stroke-linecap="round" d="M240 206l28 80M322 210l-28 76"/><path fill="#7a3b2c" d="M430 320h64l14-22 26 6-2 14-18 4-6 24-4 28h-9l-4-26h-34l-6 26h-9l-2-30-22-20 4-6z"/><path fill="#b56d4c" d="M190 374h180l60 20H240z"/>'],
+['Table for eighty','Wedding','<path fill="#4c2350" d="M0 0h600v450H0z"/><path fill="none" stroke="#c8697f" stroke-width="3" d="M0 50q150 90 300 10t300 10M0 120q160 80 320 10t280 0"/><g fill="#ffd766"><circle cx="70" cy="86" r="9"/><circle cx="150" cy="104" r="9"/><circle cx="230" cy="92" r="9"/><circle cx="320" cy="60" r="9"/><circle cx="410" cy="48" r="9"/><circle cx="510" cy="54" r="9"/><circle cx="90" cy="156" r="9"/><circle cx="190" cy="168" r="9"/><circle cx="300" cy="140" r="9"/><circle cx="420" cy="116" r="9"/><circle cx="530" cy="122" r="9"/></g><path fill="#fbeee9" d="M0 330h600v120H0z"/><path fill="#e6c8c8" d="M0 330h600v14H0z"/><path fill="#c98263" d="M262 270h76l-12 74h-52z"/><g fill="#e2604f"><circle cx="260" cy="240" r="30"/><circle cx="336" cy="236" r="32"/></g><circle cx="298" cy="212" r="34" fill="#f7a184"/><circle cx="298" cy="256" r="26" fill="#ffd9a8"/><g fill="#fff3cf"><path d="M120 240h18v100h-18zM466 240h18v100h-18z"/></g><g fill="#ffd766"><path d="M129 206q18 22 0 34-18-12 0-34zM475 206q18 22 0 34-18-12 0-34z"/></g>']
+];
+const art=s=>`<svg viewBox="0 0 600 450" role="img" aria-label="${s[0]}">${s[2]}</svg>`;
+let kind='All',list=shots,at=0;
+const draw=()=>{
+ list=kind==='All'?shots:shots.filter(s=>s[1]===kind);
+ $('filters').innerHTML=['All','Landscape','Portrait','Wedding'].map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k}</button>`).join('');
+ $('grid').innerHTML=list.map((s,i)=>`<button data-i="${i}">${art(s)}${s[0]}<br><span>${s[1]}</span></button>`).join('');
+};
+const show=i=>{at=(i+list.length)%list.length;$('pic').innerHTML=art(list[at]);$('cap').textContent=`${list[at][0]}, ${at+1} of ${list.length}`};
+$('filters').onclick=e=>{const b=e.target.closest('button');if(b){kind=b.dataset.k;draw();$('filters').querySelector('[aria-pressed=true]').focus()}};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);$('box').showModal()}};
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);$('close').onclick=()=>$('box').close();
+$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
+$('box').onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+$('form').onsubmit=e=>{e.preventDefault();e.target.reset();$('sent').textContent='The form works, but this is a demo, so nothing was sent.'};
+draw();
+}
+  <script src="https://js.storylane.io/js/staging/repx.js?data-id=cx4zun0c0omv" async></script>
+</script>
+</body>
+</html>
